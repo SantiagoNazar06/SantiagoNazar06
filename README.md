@@ -55,7 +55,7 @@
         <li><strong>Studying:</strong> Licentiate in CS (UNRC)</li>
         <li><strong>Main Focus:</strong> Backend &amp; Full-Stack Dev</li>
         <li><strong>Side Track:</strong> Pentesting &amp; Security</li>
-        <li><strong>Environment:</strong> Arch Linux &amp; VS Code</li>
+        <li><strong>Environment:</strong> Arch Linux, VS Code &amp; Bash</li>
         <li><strong>Languages:</strong> Spanish &amp; Advanced English</li>
       </ul>
     </td>
@@ -139,7 +139,21 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <h3>Password Manager</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Cybersecurity-0369A1?style=flat-square" alt="Cybersecurity">
+      </p>
+      <p>
+         Password manager that securely stores and encrypts credentials.
+      </p>
+      <ul>
+        <li><strong>Learned:</strong> How symmetric/asymmetric encryption, hashing, and key derivation works in practice.</li>
+        <li><strong>Next improvements:</strong> Adding 2FA support, password strength auditing, and clipboard auto-clear.</li>
+      </ul>
+      <p><a href="https://github.com/SantiagoNazar06/password-manager"><strong>View Repository &rarr;</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
       <h3>Barbershop Booking Micro-SaaS &nbsp; <img src="https://img.shields.io/badge/Status-Work%20in%20Progress-047857?style=flat-square" alt="Work in Progress"></h3>
       <p>
         Currently building a micro-SaaS to manage barbershop appointments: the barber sets their working days and hours, and clients pick an available slot to receive a payment link along with a mock receipt confirming the booking. The goal is to optimize the barber's schedule with zero wasted gaps in between.
@@ -149,6 +163,23 @@
 </table>
 
 <br>
+
+## Academic Projects
+
+<table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>Distributed Chat &nbsp; <img src="https://img.shields.io/badge/Academic-6D28D9?style=flat-square" alt="Academic"></h3>
+      <p>
+        Distributed chat built using WebSockets over TCP that allows users across different servers to communicate, where each server has three independent chat rooms.
+      </p>
+      <ul>
+        <li><strong>Learned:</strong> How WebSockets work over TCP and how to handle client and server messages.</li>
+      </ul>
+      <p><a href="https://github.com/SantiagoNazar06/Distributed-Chat-Websocket"><strong>View Repository &rarr;</strong></a></p>
+    </td>
+  </tr>
+</table>
 
 ## Education &amp; Stack
 
@@ -250,7 +281,7 @@
         <li><strong>Cursando:</strong> Lic. en Cs. de la Computación (UNRC)</li>
         <li><strong>Foco principal:</strong> Desarrollo Backend y Full-Stack</li>
         <li><strong>Interés paralelo:</strong> Pentesting y Seguridad</li>
-        <li><strong>Entorno:</strong> Arch Linux y VS Code</li>
+        <li><strong>Entorno:</strong> Arch Linux, VS Code y Bash</li>
         <li><strong>Idiomas:</strong> Español e Inglés Avanzado</li>
       </ul>
     </td>
@@ -334,11 +365,44 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <h3>Password Manager</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Ciberseguridad-0369A1?style=flat-square" alt="Ciberseguridad">
+      </p>
+      <p>
+        Gestor de contraseñas que cifra y almacena credenciales de forma segura.
+      </p>
+      <ul>
+        <li><strong>Qué aprendí:</strong>Cómo implementar cifrado, hashing y manejo seguro de claves en la práctica.</li>
+        <li><strong>Qué mejoraría:</strong>Sumar verificación de contraseñas débiles, 2FA y/o autolimpieza del portapapeles.</li>
+      </ul>
+      <p><a href="https://github.com/SantiagoNazar06/password-manager"><strong>Ver repositorio &rarr;</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
       <h3>Micro-SaaS de turnos para barbería &nbsp; <img src="https://img.shields.io/badge/Estado-En%20curso-047857?style=flat-square" alt="En curso"></h3>
       <p>
         Actualmente estoy creando un micro-SaaS para administrar los turnos de una barbería: el barbero carga sus días y horarios laborales, y el cliente elige un turno disponible para recibir un link de pago junto con un comprobante ficticio que acredite la solicitud. El objetivo es optimizar al máximo la agenda del barbero sin huecos desperdiciados en el medio.
       </p>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+## Proyectos Académicos
+
+<table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>Chat Distribuido &nbsp; <img src="https://img.shields.io/badge/Acad%C3%A9mico-6D28D9?style=flat-square" alt="Académico"></h3>
+      <p>
+        Chat distribuido creado mediante WebSockets con TCP que permite la comunicación de usuarios en distintos servidores, donde cada servidor posee tres salas independientes para hablar.
+      </p>
+      <ul>
+        <li><strong>Qué aprendí:</strong> Cómo funcionan los WebSockets con TCP y de qué manera manejar los mensajes de los clientes y de los servidores.</li>
+      </ul>
+      <p><a href="https://github.com/SantiagoNazar06/Distributed-Chat-Websocket"><strong>Ver repositorio &rarr;</strong></a></p>
     </td>
   </tr>
 </table>
