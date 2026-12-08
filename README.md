@@ -24,7 +24,7 @@
 <br>
 
 <blockquote>
-  Recently graduated Systems Analyst and Licentiate in Computer Science student at the National University of Río Cuarto.<br>
+  Recently Systems Analyst graduate and currently a Licentiate in Computer Science student at the National University of Río Cuarto.<br>
   Focused on building clean, maintainable software that solves real-world problems without overcomplicating things with Artificial Intelligence.<br>
   Also exploring cybersecurity, especially in the area of pentesting.
 </blockquote>
@@ -250,9 +250,9 @@
 <br>
 
 <blockquote>
-  Analista en Sistemas recibido recientemente y estudiante de la Licenciatura en Ciencias de la Computación en la Universidad Nacional de Río Cuarto.<br>
-  Enfocado en construir software ordenado, fácil de mantener y que resuelva problemas reales sin complicar de más con Inteligencia Artificial.<br>
-  También me interesa la ciberseguridad, especialmente en el área de pentesting.
+  Analista en Sistemas recibido recientemente y actual estudiante de la Licenciatura en Ciencias de la Computación en la Universidad Nacional de Río Cuarto.<br>
+Enfocado en construir software ordenado, fácil de mantener y que resuelva problemas reales sin complicar de más con Inteligencia Artificial.<br>
+También explorando la ciberseguridad, especialmente en el área de pentesting.
 </blockquote>
 
 </div>
